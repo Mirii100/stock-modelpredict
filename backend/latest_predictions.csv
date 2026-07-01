@@ -1,0 +1,96 @@
+code,name,close,predicted_return,recommendation,date
+ABSA,ABSA Bank Kenya Plc,22.9,0.0022976305,Hold,2025-10-30
+ACCS,AccessKenya Group,4.25,-3.865685e-05,Hold,2012-12-28
+AMAC,Africa Mega Agricorp Plc,70.25,-0.066261716,Avoid,2025-10-30
+ARM,ARM Cement Plc,5.55,-0.0021163109,Hold,2018-09-07
+BAMB,Bamburi Cement Ltd,47.2,0.0011693152,Hold,2025-06-12
+BAT,British American Tobacco Kenya Plc,450.0,0.00017139634,Hold,2025-10-30
+BAUM,A.Baumann,11.1,0.0024579277,Hold,2009-02-17
+BBK,Barclays Bank,15.7,0.00043752175,Hold,2012-12-28
+BERG,Crown Berger,42.5,-0.004368418,Hold,2012-12-28
+BKG,BK Group Plc,42.85,-0.008026317,Hold,2025-10-30
+BOC,BOC Kenya Plc,131.25,-0.001866441,Hold,2025-10-30
+BRIT,Britam Holdings Plc,8.7,0.0014944868,Hold,2025-10-30
+C&G,Car and General (K),24.0,0.0039054796,Hold,2012-12-28
+CABL,East African Cables Plc,1.0,0.0007898884,Hold,2025-07-10
+CARB,Carbacid Investments Plc,26.6,-0.00091808225,Hold,2025-10-30
+CFC,CFC Stanbic Holdings,41.5,8.4619314e-05,Hold,2012-12-28
+CFCI,Liberty Kenya Holdings,6.7,-0.0029423912,Hold,2012-12-28
+CGEN,Car and General (K) Ltd,55.5,-0.0028136051,Hold,2025-10-30
+CIC,CIC Insurance Group Ltd,4.7,0.0006824235,Hold,2025-10-30
+CITY,City Trust,390.0,-0.0044857385,Hold,2012-12-28
+CMC,CMC Holdings,13.5,-0.0007698868,Hold,2011-10-05
+COOP,Co-operative Bank of Kenya Ltd,21.0,0.0029537014,Hold,2025-10-30
+CRWN,Crown Paints Kenya Plc,54.0,-0.006341784,Hold,2025-10-30
+CTUM,Centum Investment Company Plc,14.7,0.0018756725,Hold,2025-10-30
+DCON,Deacons (East Africa) Plc,0.45,0.00031333262,Hold,2018-10-18
+DTK,Diamond Trust Bank Kenya Ltd,105.0,0.0015665505,Hold,2025-10-30
+EABL,East African Breweries Ltd,231.25,0.0035351785,Hold,2025-10-30
+EGAD,Eaagads Ltd,20.4,-0.0019046247,Hold,2025-10-30
+EQTY,Equity Group Holdings Plc,63.5,0.0062557473,Hold,2025-10-30
+EVRD,Eveready East Africa Ltd,1.36,-0.0016336557,Hold,2025-10-30
+FAHR,Stanlib Fahari Income-REIT,5.58,-0.013891331,Avoid,2022-05-30
+FIRE,Sameer Africa,4.15,-0.0013151352,Hold,2012-12-28
+FTGH,Flame Tree Group Holdings Ltd,1.74,-0.0011713806,Hold,2025-10-30
+GLD,ABSA NewGold ETF,4835.0,-0.001031973,Hold,2025-10-30
+HAFR,Home Afrika Ltd,1.15,-3.840434e-06,Hold,2025-10-30
+HFCK,HF Group Ltd,10.6,0.00013158743,Hold,2025-10-30
+HFCK-R,HFCK-R,0.01,0.0038594278,Hold,2024-11-29
+ICDC,Centum Investment,12.4,-0.00024769275,Hold,2012-12-28
+IMH,I & M Holdings Plc,43.8,0.0014248444,Hold,2025-10-30
+JUB,Jubilee Holdings Ltd,319.25,0.00044547836,Hold,2025-10-30
+KAPC,Kapchorua Tea Kenya Plc,232.5,0.00030943402,Hold,2025-10-30
+KCB,KCB Group Plc,60.75,0.0046308064,Hold,2025-10-30
+KCB-R,Kenya Commercial Bank (Rights),0.45,-0.3480819,Avoid,2010-07-09
+KEGN,Kenya Electricity Generating Company Plc,10.0,-0.0040487675,Hold,2025-10-30
+KENO,KenolKobil Ltd,22.0,-0.00093089044,Hold,2019-03-07
+KNRE,Kenya Re-Insurance Corporation Ltd,3.0,0.0009809663,Hold,2025-10-30
+KPLC,Kenya Power and Lighting Company Plc,13.45,0.001736125,Hold,2025-10-30
+KPLC-P4,KPLC-P4,4.51,-0.002223586,Hold,2025-10-15
+KPLC-P7,KPLC-P7,6.0,-0.0013786531,Hold,2016-11-15
+KQ,Kenya Airways Plc,3.76,-0.000883924,Hold,2025-10-30
+KUKZ,Kakuzi Plc,414.75,-0.0011784901,Hold,2025-10-30
+LBTY,Liberty Kenya Holdings Ltd,10.85,-0.008495983,Hold,2025-10-30
+LIMT,Limuru Tea Plc,385.0,-0.0018277942,Hold,2025-10-30
+LKL,Longhorn Publishers Plc,2.98,-0.0020383885,Hold,2025-10-30
+MASH,Marshalls (E.A.),14.2,-0.0011845862,Hold,2012-11-30
+MSC,Mumias Sugar Company Ltd,0.27,-0.0055386764,Hold,2022-01-20
+NBK,National Bank of Kenya Ltd,4.12,-0.0021281352,Hold,2019-09-18
+NBV,Nairobi Business Ventures Ltd,1.57,-0.00057035586,Hold,2025-10-30
+NCBA,NCBA Group Plc,81.5,-0.0035569526,Hold,2025-10-30
+NIC,NIC Bank,38.25,-0.0006773827,Hold,2012-12-28
+NMG,Nation Media Group Plc,13.55,-0.00030979112,Hold,2025-10-30
+NSE,Nairobi Securities Exchange Plc,15.55,-9.0368645e-05,Hold,2025-10-30
+OCH,Olympia Capital Holdings Ltd,7.6,-0.001470078,Hold,2025-10-30
+ORCH,Kenya Orchards Ltd,70.0,-0.001203988,Hold,2024-11-19
+PAFR,Pan Africa Insurance Holdings,40.25,-0.0017960693,Hold,2012-12-28
+PORT,East African Portland Cement Ltd,59.5,-0.006116204,Hold,2025-10-30
+REA,Rea Vipingo Plantations,19.0,-0.0026398639,Hold,2012-12-28
+SASN,Sasini Plc,18.6,-0.0010762056,Hold,2025-10-30
+SBIC,Stanbic Holdings Plc,197.25,-0.0013809593,Hold,2025-10-30
+SCAN,WPP ScanGroup Plc,2.8,0.0013564138,Hold,2025-10-30
+SCBK,Standard Chartered Bank Kenya Ltd,308.0,0.0015333443,Hold,2025-10-30
+SCOM,Safaricom Plc,29.55,0.0018231451,Hold,2025-10-30
+SGL,Standard Group Plc,6.0,-0.007252984,Hold,2025-10-30
+SKL,Shri Krishana Overseas Plc,8.06,-0.00064360705,Hold,2025-10-30
+SLAM,Sanlam Kenya Plc,9.0,-0.005169267,Hold,2025-10-30
+SMER,Sameer Africa Plc,15.25,-0.0026265692,Hold,2025-10-30
+SMWF,Satrix MSCI World Feeder ETF,857.0,-0.00055118324,Hold,2025-10-30
+TCL,Trans-Century Plc,0.71,0.000839185,Hold,2025-07-10
+TOTL,TotalEnergies Marketing Kenya Plc,46.25,-0.005287626,Hold,2025-10-30
+TPSE,TPS Eastern Africa (Serena) Ltd,16.25,-0.0014515292,Hold,2025-10-30
+UCHM,Uchumi Supermarket Plc,0.35,0.010965524,Hold,2025-10-30
+UMME,Umeme Ltd,7.88,-0.0016508092,Hold,2025-10-30
+UNGA,Unga Group Ltd,24.7,-0.0033858446,Hold,2025-10-30
+UTK,Unilever Tea Kenya,45.0,0.0014610747,Hold,2009-02-19
+WTK,Williamson Tea Kenya Plc,192.5,-0.0015467114,Hold,2025-10-30
+XPRS,Express Kenya Plc,7.38,-0.008753457,Hold,2025-10-30
+^FNK15,FTSE NSE Kenya 15 Index,207.14,-0.0022520754,Hold,2021-12-30
+^FNK25,FTSE NSE Kenya 25 Index,222.24,-0.002593672,Hold,2021-12-30
+^N10I,NSE 10-Share Index,1877.52,-0.0047347676,Hold,2025-10-30
+^N20I,NSE 20-Share Index,3090.7,-0.002315929,Hold,2025-10-30
+^N25I,NSE 25-Share Index,4900.89,-0.002891535,Hold,2025-10-30
+^NASI,NSE All-Share Index,184.97,-0.0034079521,Hold,2025-10-30
+^NBDI,NSE Bonds Index,1169.8,0.0007824647,Hold,2025-10-30
+^ZKEQTK,Zamara Kenya Equity Index (KES),3890.28,-0.0036825063,Hold,2025-10-30
+^ZKEQTU,Zamara Kenya Equity Index (USD),2592.51,-0.0037258759,Hold,2025-10-30

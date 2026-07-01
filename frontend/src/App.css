@@ -1,0 +1,317 @@
+:root {
+  --bg-dark: #0f172a;
+  --card-bg: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent-green: #10b981;
+  --accent-red: #ef4444;
+  --accent-blue: #3b82f6;
+  --border: #334155;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.live-indicator {
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #fbbf24;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #ef4444;
+  border-radius: 50%;
+}
+
+.pulse {
+  box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.metric.highlight {
+  border-color: var(--accent-green);
+  background: #064e3b22;
+}
+
+.metric highlight .value { color: var(--accent-green); }
+
+.high-precision-row {
+  background-color: #10b98111 !important;
+}
+
+.verified-tag {
+  background: var(--accent-green);
+  color: #064e3b;
+  font-size: 0.6rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 0.5rem;
+  text-transform: uppercase;
+}
+
+.badge.strong-buy { background-color: #059669; color: #ecfdf5; border: 1px solid #10b981; }
+.badge.strong-avoid { background-color: #dc2626; color: #fef2f2; border: 1px solid #ef4444; }
+
+.metric .label {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.metric .value {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--accent-blue);
+}
+
+.conf-bar-bg {
+  width: 100px;
+  height: 6px;
+  background: #334155;
+  border-radius: 3px;
+  margin-bottom: 4px;
+}
+
+.conf-bar-fill {
+  height: 100%;
+  background: var(--accent-blue);
+  border-radius: 3px;
+}
+
+.subtext {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+}
+
+.alert {
+  color: var(--accent-red);
+  background-color: #ef444411;
+  border-radius: 4px;
+  padding: 0.5rem !important;
+}
+
+.badge.info { background-color: #1e3a8a; color: #93c5fd; }
+.badge.xai { background-color: #3730a3; color: #c7d2fe; }
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  background: linear-gradient(to right, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header p {
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
+.top-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0 0;
+}
+
+.card li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #33415566;
+}
+
+.card li:last-child {
+  border-bottom: none;
+}
+
+.stock-code {
+  font-weight: bold;
+}
+
+.buy-card { border-top: 4px solid var(--accent-green); }
+.avoid-card { border-top: 4px solid var(--accent-red); }
+
+.buy-card .prediction { color: var(--accent-green); font-weight: bold; }
+.avoid-card .prediction { color: var(--accent-red); font-weight: bold; }
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+input, select {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  outline: none;
+}
+
+input { flex-grow: 1; }
+
+.table-container {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  background-color: #33415533;
+  padding: 1rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+tr:hover {
+  background-color: #33415533;
+}
+
+.pos { color: var(--accent-green); }
+.neg { color: var(--accent-red); }
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.metric.highlight {
+  border-color: var(--accent-green);
+  background: #064e3b22;
+}
+
+.metric highlight .value { color: var(--accent-green); }
+
+.high-precision-row {
+  background-color: #10b98111 !important;
+}
+
+.verified-tag {
+  background: var(--accent-green);
+  color: #064e3b;
+  font-size: 0.6rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 0.5rem;
+  text-transform: uppercase;
+}
+
+.badge.strong-buy { background-color: #059669; color: #ecfdf5; border: 1px solid #10b981; }
+.badge.strong-avoid { background-color: #dc2626; color: #fef2f2; border: 1px solid #ef4444; }
+.badge.hold { background-color: #1e3a8a; color: #93c5fd; border: 1px solid #3b82f6; }
+
+/* Sorting Indicators */
+th {
+  cursor: pointer;
+  position: relative;
+}
+
+th::after {
+  content: '';
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: solid transparent;
+  height: 0;
+  width: 0;
+  border-width: 4px;
+}
+
+th.ascending::after {
+  border-bottom-color: var(--accent-blue);
+  transform: translateY(-50%) rotate(180deg);
+}
+
+th.descending::after {
+  border-bottom-color: var(--accent-blue);
+}
+
+td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+td.pos { color: var(--accent-green); }
+td.neg { color: var(--accent-red); }
+
+.note {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-top: 2rem;
+}
