@@ -7,6 +7,9 @@ import json
 import os
 from ultra_engine import UltraIntelligentEngine
 
+# Define base directory relative to this file
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 app = FastAPI(title="NSE Ultra-Terminal (90%+ Precision)")
 
 app.add_middleware(
@@ -14,20 +17,22 @@ app.add_middleware(
 )
 
 ENGINE = None
-if os.path.exists("backend/ultra_engine.joblib"):
-    ENGINE = joblib.load("backend/ultra_engine.joblib")
+engine_path = os.path.join(BASE_DIR, "ultra_engine.joblib")
+if os.path.exists(engine_path):
+    ENGINE = joblib.load(engine_path)
 
-FULL_DATA = pd.read_csv("backend/consolidated_nse_data.csv")
+FULL_DATA = pd.read_csv(os.path.join(BASE_DIR, "consolidated_nse_data.csv"))
 FULL_DATA['date'] = pd.to_datetime(FULL_DATA['date'])
-MACRO_DATA = pd.read_csv("backend/macro_indicators.csv")
+MACRO_DATA = pd.read_csv(os.path.join(BASE_DIR, "macro_indicators.csv"))
 MACRO_DATA['date'] = pd.to_datetime(MACRO_DATA['date'])
 
 @app.get("/live-market")
 async def live_market():
-    if not os.path.exists("backend/live_state.json"):
+    live_state_path = os.path.join(BASE_DIR, "live_state.json")
+    if not os.path.exists(live_state_path):
         raise HTTPException(status_code=404, detail="Stream not active")
         
-    with open("backend/live_state.json", "r") as f:
+    with open(live_state_path, "r") as f:
         live_json = json.load(f)
         
     sim_date = pd.to_datetime(live_json['last_update'])

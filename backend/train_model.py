@@ -5,6 +5,8 @@ from sklearn.metrics import mean_absolute_error
 import joblib
 import os
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 def calculate_rsi(series, period=14):
     delta = series.diff()
     gain = (delta.where(delta > 0, 0)).rolling(window=period).mean()
@@ -52,7 +54,7 @@ def engineer_features(df):
     return df
 
 def train_model():
-    data_path = "backend/consolidated_nse_data.csv"
+    data_path = os.path.join(BASE_DIR, "consolidated_nse_data.csv")
     if not os.path.exists(data_path):
         print("Data not found. Run process_data.py first.")
         return
@@ -90,8 +92,8 @@ def train_model():
     model.fit(X_train, y_train, eval_set=[(X_test, y_test)], verbose=50)
     
     # Save model and feature metadata
-    joblib.dump(model, "backend/stock_model.joblib")
-    joblib.dump(features, "backend/feature_cols.joblib")
+    joblib.dump(model, os.path.join(BASE_DIR, "stock_model.joblib"))
+    joblib.dump(features, os.path.join(BASE_DIR, "feature_cols.joblib"))
     print("Model and features saved.")
     
     # Generate and save latest predictions for ALL stocks
@@ -111,7 +113,7 @@ def train_model():
     
     # Save results for API
     output_cols = ['code', 'name', 'close', 'predicted_return', 'recommendation', 'date']
-    latest_feat[output_cols].to_csv("backend/latest_predictions.csv", index=False)
+    latest_feat[output_cols].to_csv(os.path.join(BASE_DIR, "latest_predictions.csv"), index=False)
     print(f"Predictions saved for {len(latest_feat)} stocks.")
 
 if __name__ == "__main__":

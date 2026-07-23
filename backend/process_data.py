@@ -3,6 +3,9 @@ import glob
 import os
 import re
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATASET_DIR = os.path.join(BASE_DIR, "..", "dataset")
+
 def clean_numeric(x):
     if isinstance(x, str):
         x = x.replace(',', '')
@@ -20,7 +23,7 @@ def clean_numeric(x):
         return 0.0
 
 def process_data():
-    all_files = glob.glob("dataset/NSE_data_all_stocks_*.csv")
+    all_files = glob.glob(os.path.join(DATASET_DIR, "NSE_data_all_stocks_*.csv"))
     df_list = []
     
     for filename in all_files:
@@ -80,7 +83,7 @@ def process_data():
     # Drop duplicates based on date AND code
     full_df = full_df.drop_duplicates(subset=['date', 'code'])
     
-    output_path = "backend/consolidated_nse_data.csv"
+    output_path = os.path.join(BASE_DIR, "consolidated_nse_data.csv")
     full_df.to_csv(output_path, index=False)
     print(f"Consolidated data saved to {output_path}. Shape: {full_df.shape}")
 

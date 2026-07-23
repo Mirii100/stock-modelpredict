@@ -7,6 +7,8 @@ from sklearn.preprocessing import StandardScaler
 import joblib
 import os
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 class UltraIntelligentEngine:
     def __init__(self):
         self.classifier = None
@@ -92,8 +94,8 @@ class UltraIntelligentEngine:
         return df.dropna()
 
     def train_until_target(self, max_iterations=5):
-        stock_df = pd.read_csv("backend/consolidated_nse_data.csv")
-        macro_df = pd.read_csv("backend/macro_indicators.csv")
+        stock_df = pd.read_csv(os.path.join(BASE_DIR, "consolidated_nse_data.csv"))
+        macro_df = pd.read_csv(os.path.join(BASE_DIR, "macro_indicators.csv"))
         
         # Ensure lowercase
         stock_df.columns = [c.lower() for c in stock_df.columns]
@@ -159,7 +161,7 @@ class UltraIntelligentEngine:
         self.regressor = xgb.XGBRegressor(n_estimators=500, max_depth=10, learning_rate=0.05)
         self.regressor.fit(X_train_scaled, y_reg_train)
         
-        joblib.dump(self, "backend/intelligent_engine.joblib")
+        joblib.dump(self, os.path.join(BASE_DIR, "intelligent_engine.joblib"))
         print("Ultra Engine Saved.")
 
 if __name__ == "__main__":

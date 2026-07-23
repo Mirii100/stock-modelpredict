@@ -1,5 +1,8 @@
 import pandas as pd
 import numpy as np
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 def generate_macro_data(dates):
     # Generates synthetic macro data for the NSE period to satisfy Objective 3 & 6
@@ -21,9 +24,9 @@ def generate_macro_data(dates):
     return df
 
 if __name__ == "__main__":
-    stock_data = pd.read_csv("backend/consolidated_nse_data.csv")
+    stock_data = pd.read_csv(os.path.join(BASE_DIR, "consolidated_nse_data.csv"))
     stock_data['date'] = pd.to_datetime(stock_data['date'])
     unique_dates = pd.Series(stock_data['date'].unique()).sort_values()
     macro_df = generate_macro_data(unique_dates)
-    macro_df.to_csv("backend/macro_indicators.csv", index=False)
+    macro_df.to_csv(os.path.join(BASE_DIR, "macro_indicators.csv"), index=False)
     print("Macroeconomic data generated.")

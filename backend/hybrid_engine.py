@@ -12,6 +12,8 @@ import warnings
 
 warnings.filterwarnings("ignore")
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 class HybridNSEEngine:
     def __init__(self):
         self.xgb_clf = None
@@ -67,8 +69,8 @@ class HybridNSEEngine:
         return 100 - (100 / (1 + (gain / (loss + 1e-9))))
 
     def train_ensemble(self):
-        stock_df = pd.read_csv("backend/consolidated_nse_data.csv")
-        macro_df = pd.read_csv("backend/macro_indicators.csv")
+        stock_df = pd.read_csv(os.path.join(BASE_DIR, "consolidated_nse_data.csv"))
+        macro_df = pd.read_csv(os.path.join(BASE_DIR, "macro_indicators.csv"))
         
         df = self.engineer_features(stock_df, macro_df)
         
@@ -123,7 +125,7 @@ class HybridNSEEngine:
         }
         
         print(f"Ensemble Trained. Acc: {acc:.2f}, RMSE: {rmse:.4f}")
-        joblib.dump(self, "backend/intelligent_engine.joblib")
+        joblib.dump(self, os.path.join(BASE_DIR, "intelligent_engine.joblib"))
 
 if __name__ == "__main__":
     engine = HybridNSEEngine()
